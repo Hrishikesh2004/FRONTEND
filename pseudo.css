@@ -1,0 +1,49 @@
+.main p{
+    color: red;
+    font-size: 20px;
+}
+p{
+    color: blue;
+    font-size: 30px;
+}
+.main p:first-child{
+    color: green;
+    font-size: 40px;
+}
+.main >p:last-child{
+    color: orange;
+    font-size: 50px;
+}
+.main p:nth-child(3){
+    color: purple;
+    font-size: 60px;
+}
+.maininner p{
+    background: brown;
+    width: 1170px;
+    margin:auto;
+}
+.hoverbox{
+    width: 200px;
+    height: 200px;
+    background: yellow;
+    transition: 5s;
+}
+.hoverbox:hover{
+    background: red;
+    color: white;
+    font-size: 20px;
+}
+.hoverbox h2{
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+}
+.slink i{
+    color:red;
+    font-size: 40px;
+}
+.slink i:hover{
+    color: blue;
+    font-size: 50px;
+    transition: 5s;
+}
