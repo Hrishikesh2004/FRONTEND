@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account | Recipe Finder</title>
+    <link rel="stylesheet" href="account.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>My Account</h1>
+
+        <div class="profile-box">
+            <h2>Profile Information</h2>
+
+            <label>Username</label>
+            <input type="text" id="username" disabled>
+
+            <label>Email</label>
+            <input type="email" id="email">
+
+            <label>Phone</label>
+            <input type="text" id="phone">
+
+            <button onclick="saveDetails()">Save Changes</button>
+        </div>
+
+        <div class="profile-box">
+            <h2>Change Password</h2>
+
+            <label>New Password</label>
+            <input type="password" id="newPass">
+
+            <label>Confirm Password</label>
+            <input type="password" id="confirmPass">
+
+            <button onclick="changePassword()">Update Password</button>
+        </div>
+
+        <button class="logout-btn" onclick="logout()">Logout</button>
+        
+        <p id="msg"></p>
+    </div>
+
+    <script src="account.js"></script>
+</body>
+</html>

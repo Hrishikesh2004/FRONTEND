@@ -18,13 +18,13 @@
   //  i++;
 //}while(i<=5);
 
-//for(let i=1; i<=200; i++){
- //   console.log(i);
-   // if(i==10){
-   //     break; >=loop ko yahi pr rok dega
+// for(let i=1; i<=200; i++){
+//    console.log(i);
+//    if(i==10){
+//        break; //>=loop ko yahi pr rok dega
 
-    //}
-//}
+//     }
+// }
 
 //for(let i=1; i<=10; i++){
   //  if(i==5){
@@ -59,6 +59,7 @@
 // }
 
 //to skip mumltiple of 3
+ 
 // for(let i=1; i<=20; i++){
 //   if(i%3==0)
 //     continue;
@@ -86,7 +87,7 @@
 
 // >>>>>>>function statement<<<<<<
 //  function add(){
-//    console.log("Hello World");
+  //  console.log("Hello World");
 // }
 //  add();
 
@@ -120,6 +121,7 @@
 // add(100,200);
 
 // <<<<<function rest>>>>>
+
 // function add(...val){
 //    console.log(val);
 //}
@@ -220,6 +222,7 @@
 //    console.log(checkAge(23));
 
 /// write a code for BMI calculator
+
 // function bmiCalculator(weight,height){
 //   let bmi=weight/(height*height);
 //   return bmi;
@@ -352,6 +355,7 @@
 //   food:"malai kovta",
 // };
 // let aa="name";
+// obj[aa];
 
 // const user = {
 //   name:"hrishikesh",
@@ -365,4 +369,58 @@
 //   },
 // };
 // user.address.location.lat
-// destructuring let {let,lng}=user.address.location;
+// destructuring = let {lat,lng}=user.address.location;
+
+// LOOPING:for-in,object.keys,object.entries
+
+// let obj ={
+//   name:"hrishikesh",
+//   age:19,
+//   email:hrishikesh@gmail.com,
+// };
+
+// for(let key in obj){
+//   console.log(key);
+// console.log(obj[key]);
+// / console.log(key,obj[key]);
+
+// }
+// console.log(KeyboardEvent,obj[key]);
+//object.keys(obj); = opbject ke sare key ko array me dal deta hai
+// object.entries(obj); =array ka array banata hai
+
+// copying object : spread,object.assign,deep clone
+
+// let obj ={
+//   name:"hrishikesh",
+//   age:19,
+//   email:hrishikesh@gmail.com,
+//   address: {
+//      city:"bhopal",},
+// };
+// let obj2 = {...obj};
+
+// let obj2 = object.assign({},obj);
+// let obj2 = object.assign({price:infinity},obj);
+//(JSON.stringify(obj)) = string me badal jayega
+//JSON.parse(JSON.stringify(obj))=string ko badal kar actual form me la dega
+//let obj2 = JSON.parse(JSON.stringify(obj))=nested structure ko copy karane ke liye
+
+// optional chaining
+// obj?.address?.city
+//computed properties
+//let role="admin";
+
+//let obj ={
+//   name:"hrishikesh",
+//   age:19,
+//   email:hrishikesh@gmail.com,
+//   address: {
+//      city:"bhopal",},
+// [role]:"hrishikesh",
+// };
+
+
+
+
+
